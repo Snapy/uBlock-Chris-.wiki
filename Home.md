@@ -7,11 +7,10 @@ Most links redirect to µBlock's main wiki.
 
 - [Change log](https://github.com/gorhill/uBlock/releases) ([old one](https://github.com/gorhill/uBlock/wiki/Change-log))
 - [Quick guide: popup user interface](https://github.com/snapy/uBlock/wiki/Quick-guide:-popup-user-interface)
-- [FAQ](https://github.com/gorhill/uBlock/wiki/FAQ)
+- [F.A.Q](/snapy/uBlock/wiki/F.A.Q)
 - [Does µBlock block ads or just hide them?](https://github.com/gorhill/uBlock/wiki/Does-%C2%B5Block-blocks-ads-or-just-hide-them%3F)
 - [About the required permissions](https://github.com/gorhill/uBlock/wiki/About-the-required-permissions)
 - [Memory footprint: what happens inside µBlock after installation](https://github.com/gorhill/uBlock/wiki/Memory-footprint:-what-happens-inside-%C2%B5Block-after-installation)
-- [About that CSS selector with "www.faceporn.net" in it...](https://github.com/gorhill/uBlock/wiki/About-that-CSS-selector-with-%22www.faceporn.net%22-in-it...)
 - [How to whitelist a web site](/gorhill/uBlock/wiki/How-to-whitelist-a-web-site)
 - Install from [Chrome store](https://chrome.google.com/webstore/detail/%C2%B5block/cjpalhdlnbpafiamejdnhcphjbkeiagm), [Opera store](https://addons.opera.com/en-gb/extensions/details/ublock/), or [manually](/gorhill/uBlock/tree/master/dist#install).
     - [My answer to web store reviews where appropriate](/gorhill/uBlock/wiki/My-answer-to-web-store-reviews-where-appropriate)
@@ -35,4 +34,3 @@ Most links redirect to µBlock's main wiki.
 - [Various videos showing side by side comparison of the load speed of complex sites](/gorhill/uBlock/wiki/Various-videos-showing-side-by-side-comparison-of-the-load-speed-of-complex-sites)
 - [What µBlock can and can not (currently) do](/gorhill/uBlock/wiki/What-%C2%B5Block-can-and-can-not-(currently)-do)
 - [What I expect µBlock to do in the (near) future](/snapy/uBlock/wiki/What-%C2%B5Block-will-or-should-do)
-- [Why don't you accept donations?](/gorhill/uBlock/wiki/Why-don't-you-accept-donations%3F)
