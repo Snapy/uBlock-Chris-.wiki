@@ -15,8 +15,8 @@ Here is my selection of lists:
     - EasyPrivacy
     - Fanboy's Enhanced Tracking List
   - Social
-    - Anti-ThirdpartySocial : to get rid of Facebook
-    - Fanboy's Social Blocking List : if you don't use/care about social networks
+    - Anti-ThirdpartySocial : to get rid of Facebook (not always used).
+    - Fanboy's Social Blocking List : if you don't use/care about social networks (idem).
 
 - Hosts
   - Malware domains
@@ -35,6 +35,6 @@ Here is my selection of lists:
 
 => ~ 105 000 network filters and ~ 45 000 cosmetic filters (20 Feb. 2015)
 
-Other lists you might consider using are listed [here] (/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) and [here] (/gorhill/uBlock/wiki/Lists-from-around-the-web) (my wiki).
+Other lists you might consider using are listed [here] (/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) and [here] (/snapy/uBlock/wiki/Lists-from-around-the-web) (my wiki).
 
 **Important:** Use at your own risks, although there shouldn't be any.
