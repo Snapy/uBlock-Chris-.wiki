@@ -1,34 +1,39 @@
 You should use [default-deny](/gorhill/uBlock/wiki/Dynamic-filtering:-default-deny) now or any other 3rd party request blocking approach. There are more or less nasties left unblocked by mainstream static filters (too many according to gorhill).
 
 ***
+
 Here is my selection of lists:
--> My filters
--> µBlock filters
--> µBlock filters - Privacy
-- Ads
-  - Anti-Adblock Killers (with the userscript)
-  - EasyList
-  - Peter Lowe's Ad server List
-- Privacy
-  - EasyPrivacy
-  - Fanboy's Enhanced Tracking List
-- Malware domains
-  - Malware Domain List
+- Common
+    - My filters
+    - µBlock filters
+    - µBlock filters - Privacy
+  - Ads
+    - Anti-Adblock Killers (with the userscript)
+    - EasyList
+    - Peter Lowe's Ad server List
+  - Privacy
+    - EasyPrivacy
+    - Fanboy's Enhanced Tracking List
+  - Social
+    - Anti-ThirdpartySocial : to get rid of Facebook
+    - Fanboy's Social Blocking List : if you don't use/care about social networks
+
+- Hosts
   - Malware domains
-  - Spam404
-- Social
-  - Anti-ThirdpartySocial : to get rid of Facebook
-  - Fanboy's Social Blocking List : if you don't use/care about social networks
-- Multipurpose
-  - Dan Pollock’s hosts file‎
-  - hpHosts’s Ad and tracking servers‎
-  -  MVPS HOSTS
+    - Malware Domain List
+    - Malware domains
+    - Spam404
+  - Multipurpose
+    - Dan Pollock’s hosts file‎
+    - hpHosts’s Ad and tracking servers‎
+    -  MVPS HOSTS
+
 - Regions, Languages
   - EU: Prebake - Filter Obtrusive Cookie Notices
   - My language list
 
 => ~ 100 000 network filters and ~ 45 000 cosmetic filters (20 Feb. 2015)
 
-Other lists you might consider using are listed [here] (/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) and [here] (/gorhill/uBlock/wiki/lists-from-around-the-web) (my wiki).
+Other lists you might consider using are listed [here] (/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) and [here] (/gorhill/uBlock/wiki/Lists-from-around-the-web) (my wiki).
 
 **Important:** Use at your own risks, although there shouldn't be any.
