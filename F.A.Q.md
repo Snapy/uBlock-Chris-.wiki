@@ -1,7 +1,3 @@
-<sup>[中文](https://github.com/fang5566/uBlock/wiki/FAQ)</sup>
-
-***
-
 Collection of questions which have been asked, along with the answer I provided, or I would have provided.
 
 #### Does it block Youtube ads?
@@ -63,3 +59,17 @@ These filter lists do not come with a Creative Common license, thus µBlock is n
 No.
 
 I like to code, and the reward is to see the resulting work useful to others, sometimes [in unexpected ways](https://www.youtube.com/watch?v=90NsjKvz9Ns).
+
+
+#### About that CSS selector with "www.faceporn.net" in it...
+
+About that `[href^="http://www.faceporn.net/free?"]` CSS selector injected in some web page: Github non-issue #161, [_"Style injection?"_](https://github.com/gorhill/uBlock/issues/161).
+
+#### Why don't you accept donations?
+
+I don't want the administrative workload coming with donations. I don't want the project to become in need of funding in any way: no dedicated home page + no forum = no cost = no need for funding. I want to be free to move onto something else if ever I get tired working on these projects (no donations = no expectations).
+
+Have a thought for the maintainers of the various lists. These lists are everything. This can't be emphasized enough.
+
+#### 
+
