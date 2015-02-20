@@ -1,7 +1,6 @@
-Welcome to the Snapy µBlock Wiki!
+Welcome to the µBlock Wiki (slightly modified) !
 
 -
-
 Most links redirect to µBlock's main wiki.
 
 ***
@@ -20,7 +19,7 @@ Most links redirect to µBlock's main wiki.
 - [Filter syntax extensions](https://github.com/gorhill/uBlock/wiki/Filter-syntax-extensions)
 - [Dynamic filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering)
 - [Experimental features](https://github.com/gorhill/uBlock/wiki/Experimental-features)
-- [Tricks and tips](https://github.com/gorhill/uBlock/wiki/Tricks-and-tips)
+- [Tricks and tips](/gorhill/uBlock/wiki/Tricks-and-tips)
 - [µBlock vs. ABP: efficiency compared](/gorhill/uBlock/wiki/%C2%B5Block-vs.-ABP:-efficiency-compared)
     - [Own memory usage: benchmarks over time](https://github.com/gorhill/uBlock/wiki/Own-memory-usage:-benchmarks-over-time)
     - [Contributed memory usage: benchmarks over time](https://github.com/gorhill/uBlock/wiki/Contributed-memory-usage:-benchmarks-over-time)
@@ -30,8 +29,8 @@ Most links redirect to µBlock's main wiki.
     - [Myth: µBlock is just slightly less resource intensive than Adblock Plus](https://github.com/gorhill/uBlock/wiki/Myth:-%C2%B5Block-is-just-slightly-less-resource-intensive-than-Adblock-Plus)
     - [Counterpoints: unsorted](https://github.com/gorhill/uBlock/wiki/Counterarguments)
 - [µBlock and others: Blocking ads, trackers, malwares](/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares)
-- [Filter lists: gorhill](https://github.com/gorhill/uBlock/wiki/Filter-lists:-gorhill)
-- [Filter lists: Snapy](https://github.com/snapy/uBlock/wiki/Filter-lists:-snapy)
+- [Filter lists : gorhill](https://github.com/gorhill/uBlock/wiki/Filter-lists:-gorhill)
+- [Filter lists : Snapy](https://github.com/snapy/uBlock/wiki/Filter-lists-:-snapy)
 - [About "This other extension reports more stuff blocked!"](/gorhill/uBlock/wiki/About-%22This-other-extension-reports-more-stuff-blocked!%22)
 - [Various videos showing side by side comparison of the load speed of complex sites](/gorhill/uBlock/wiki/Various-videos-showing-side-by-side-comparison-of-the-load-speed-of-complex-sites)
 - [What µBlock can and can not (currently) do](/gorhill/uBlock/wiki/What-%C2%B5Block-can-and-can-not-(currently)-do)
