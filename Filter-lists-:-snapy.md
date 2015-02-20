@@ -30,9 +30,10 @@ Here is my selection of lists:
 
 - Regions, Languages
   - EU: Prebake - Filter Obtrusive Cookie Notices
-  - My language list
+  - My language list (FR)
+  - AntiPubWeb (FR)
 
-=> ~ 100 000 network filters and ~ 45 000 cosmetic filters (20 Feb. 2015)
+=> ~ 105 000 network filters and ~ 45 000 cosmetic filters (20 Feb. 2015)
 
 Other lists you might consider using are listed [here] (/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) and [here] (/gorhill/uBlock/wiki/Lists-from-around-the-web) (my wiki).
 
