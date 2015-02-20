@@ -1,7 +1,7 @@
 Welcome to the µBlock Wiki (slightly modified) !
 
 -
-Most links redirect to µBlock's main wiki.
+Install from [Chrome web store] (https://chrome.google.com/webstore/detail/%C2%B5block/cjpalhdlnbpafiamejdnhcphjbkeiagm), [Opera web store] (https://addons.opera.com/en-gb/extensions/details/ublock/), [AMO] (https://addons.mozilla.org/en-US/firefox/addon/ublock/) or if you don't care visiting proprietary web stores, install [manually] (/gorhill/uBlock/tree/master/dist#install). To file for issues/bugs/suggestions, go [here] (/gorhill/uBlock/issues).
 
 ***
 
@@ -12,8 +12,7 @@ Most links redirect to µBlock's main wiki.
 - [About the required permissions](https://github.com/gorhill/uBlock/wiki/About-the-required-permissions)
 - [Memory footprint: what happens inside µBlock after installation](https://github.com/gorhill/uBlock/wiki/Memory-footprint:-what-happens-inside-%C2%B5Block-after-installation)
 - [How to whitelist a web site](/gorhill/uBlock/wiki/How-to-whitelist-a-web-site)
-- Install from [Chrome store](https://chrome.google.com/webstore/detail/%C2%B5block/cjpalhdlnbpafiamejdnhcphjbkeiagm), [Opera store](https://addons.opera.com/en-gb/extensions/details/ublock/), or [manually](/gorhill/uBlock/tree/master/dist#install).
-    - [My answer to web store reviews where appropriate](/gorhill/uBlock/wiki/My-answer-to-web-store-reviews-where-appropriate)
+- [My answer to web store reviews where appropriate](/gorhill/uBlock/wiki/My-answer-to-web-store-reviews-where-appropriate)
 - [Privacy stuff](https://github.com/gorhill/uBlock/wiki/Privacy-stuff)
 - [Filter syntax extensions](https://github.com/gorhill/uBlock/wiki/Filter-syntax-extensions)
 - [Dynamic filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering)
