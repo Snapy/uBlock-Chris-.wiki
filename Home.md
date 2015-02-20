@@ -1,6 +1,8 @@
 Welcome to the Snapy µBlock Wiki!
 
-<sup>[中文](https://github.com/fang5566/uBlock/wiki/Home)</sup>
+-
+
+Most links redirect to µBlock's main wiki.
 
 ***
 
