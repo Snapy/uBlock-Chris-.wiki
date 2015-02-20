@@ -1,11 +1,11 @@
-Welcome to the uBlock wiki!
+Welcome to the Snapy µBlock Wiki!
 
 <sup>[中文](https://github.com/fang5566/uBlock/wiki/Home)</sup>
 
 ***
 
 - [Change log](https://github.com/gorhill/uBlock/releases) ([old one](https://github.com/gorhill/uBlock/wiki/Change-log))
-- [Quick guide: popup user interface](https://github.com/gorhill/uBlock/wiki/Quick-guide:-popup-user-interface)
+- [Quick guide: popup user interface](https://github.com/snapy/uBlock/wiki/Quick-guide:-popup-user-interface)
 - [FAQ](https://github.com/gorhill/uBlock/wiki/FAQ)
 - [Does µBlock block ads or just hide them?](https://github.com/gorhill/uBlock/wiki/Does-%C2%B5Block-blocks-ads-or-just-hide-them%3F)
 - [About the required permissions](https://github.com/gorhill/uBlock/wiki/About-the-required-permissions)
@@ -29,7 +29,9 @@ Welcome to the uBlock wiki!
     - [Counterpoints: unsorted](https://github.com/gorhill/uBlock/wiki/Counterarguments)
 - [µBlock and others: Blocking ads, trackers, malwares](/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares)
 - [Filter lists: gorhill](https://github.com/gorhill/uBlock/wiki/Filter-lists:-gorhill)
+- [Filter lists: Snapy](https://github.com/snapy/uBlock/wiki/Filter-lists:-snapy)
 - [About "This other extension reports more stuff blocked!"](/gorhill/uBlock/wiki/About-%22This-other-extension-reports-more-stuff-blocked!%22)
 - [Various videos showing side by side comparison of the load speed of complex sites](/gorhill/uBlock/wiki/Various-videos-showing-side-by-side-comparison-of-the-load-speed-of-complex-sites)
 - [What µBlock can and can not (currently) do](/gorhill/uBlock/wiki/What-%C2%B5Block-can-and-can-not-(currently)-do)
+- [What I expect µBlock to do in the (near) future](/snapy/uBlock/wiki/What-%C2%B5Block-will-or-should-do)
 - [Why don't you accept donations?](/gorhill/uBlock/wiki/Why-don't-you-accept-donations%3F)
