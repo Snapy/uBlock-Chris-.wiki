@@ -1,13 +1,17 @@
 Welcome to the µBlock Wiki (slightly modified) !
 
 -
-Install from [Chrome web store] (https://chrome.google.com/webstore/detail/%C2%B5block/cjpalhdlnbpafiamejdnhcphjbkeiagm), [Opera web store] (https://addons.opera.com/en-gb/extensions/details/ublock/), [AMO] (https://addons.mozilla.org/en-US/firefox/addon/ublock/) or if you don't care visiting proprietary web stores, install [manually] (/gorhill/uBlock/tree/master/dist#install). To file for issues/bugs/suggestions, go [here] (/gorhill/uBlock/issues).
+Install from [Chrome web store] (https://chrome.google.com/webstore/detail/%C2%B5block/cjpalhdlnbpafiamejdnhcphjbkeiagm), [Opera web store] (https://addons.opera.com/en-gb/extensions/details/ublock/), [Firefox Add-ons] (https://addons.mozilla.org/en-US/firefox/addon/ublock/) or if you don't care visiting proprietary web stores, install [manually] (/gorhill/uBlock/tree/master/dist#install). To file for issues/bugs/suggestions, go [here] (/gorhill/uBlock/issues).
 
 ***
 
 - [Change log](/gorhill/uBlock/releases) ([old one](/gorhill/uBlock/wiki/Change-log))
-- [Quick guide : popup user interface](/snapy/uBlock/wiki/Quick-guide:-popup-user-interface)
-- [How to whitelist a web site](/gorhill/uBlock/wiki/How-to-whitelist-a-web-site)
+- User guide
+  - [Quick guide : popup user interface](/snapy/uBlock/wiki/Quick-guide:-popup-user-interface)
+  - [How to whitelist a web site](/gorhill/uBlock/wiki/How-to-whitelist-a-web-site)
+  - [Filter syntax extensions](/gorhill/uBlock/wiki/Filter-syntax-extensions)
+  - [Dynamic filtering](/gorhill/uBlock/wiki/Dynamic-filtering)
+- [Experimental features](/snapy/uBlock/wiki/Experimental-features)
 - [F.A.Q](/snapy/uBlock/wiki/F.A.Q)
   - [Does µBlock block ads or just hide them?](/gorhill/uBlock/wiki/Does-%C2%B5Block-blocks-ads-or-just-hide-them%3F)
   - [Memory footprint : what happens inside µBlock after installation](/gorhill/uBlock/wiki/Memory-footprint:-what-happens-inside-%C2%B5Block-after-installation)
@@ -16,9 +20,6 @@ Install from [Chrome web store] (https://chrome.google.com/webstore/detail/%C2%B
   - [About the required permissions](/gorhill/uBlock/wiki/About-the-required-permissions)
 - [My answer to web store reviews where appropriate](/gorhill/uBlock/wiki/My-answer-to-web-store-reviews-where-appropriate)
 - [Privacy stuff](/snapy/uBlock/wiki/Privacy-stuff)
-- [Filter syntax extensions](/gorhill/uBlock/wiki/Filter-syntax-extensions)
-- [Dynamic filtering](/gorhill/uBlock/wiki/Dynamic-filtering)
-- [Experimental features](/snapy/uBlock/wiki/Experimental-features)
 - [Tricks and tips](/gorhill/uBlock/wiki/Tricks-and-tips)
 - µBlock and others : 
   - [Blocking ads, trackers, malwares](/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares)
