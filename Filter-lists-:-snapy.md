@@ -1,12 +1,11 @@
 You should use [default-deny](/gorhill/uBlock/wiki/Dynamic-filtering:-default-deny) now or any other 3rd party request blocking approach. There are more or less nasties left unblocked by mainstream static filters (too many according to gorhill).
 
 ***
-
-Here is my selection of lists:
+   Here is my selection of lists :
 - Common
-    - *My filters*
-    - µBlock filters
-    - µBlock filters - Privacy
+  - *My filters*
+  - µBlock filters
+  - µBlock filters - Privacy
   - Ads
     - Anti-Adblock Killers (with the userscript)
     - EasyList
@@ -19,7 +18,7 @@ Here is my selection of lists:
     - Fanboy's Social Blocking List : if you don't use/care about social networks (idem).
 
 - Hosts (do not select if using along µMatrix)
-  - Malware domains
+  - Malware
     - Malware Domain List
     - Malware domains
     - Spam404
