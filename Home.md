@@ -9,7 +9,7 @@ Install from web stores ([Chrome](https://chrome.google.com/webstore/detail/%C2%
   - [Quick guide : popup user interface](/snapy/uBlock/wiki/Quick-guide:-popup-user-interface)
   - [How to whitelist a web site](/gorhill/uBlock/wiki/How-to-whitelist-a-web-site)
   - [Filter syntax extensions](/gorhill/uBlock/wiki/Filter-syntax-extensions)
-  - [Dynamic filtering](/gorhill/uBlock/wiki/Dynamic-filtering)
+  - [Dynamic filtering](/snapy/uBlock/wiki/Dynamic-filtering)
     - [Experimental features](/snapy/uBlock/wiki/Experimental-features)
 - FAQ
   - [General F.A.Q](/snapy/uBlock/wiki/F.A.Q)
@@ -23,7 +23,7 @@ Install from web stores ([Chrome](https://chrome.google.com/webstore/detail/%C2%
   - [Filter lists : gorhill](/gorhill/uBlock/wiki/Filter-lists:-gorhill)
   - [Filter lists : Snapy](/snapy/uBlock/wiki/Filter-lists-:-snapy)
   - [What µBlock can and can not (currently) do](/gorhill/uBlock/wiki/What-%C2%B5Block-can-and-can-not-(currently)-do)
-  - [What I expect µBlock to do in the (near) future](/snapy/uBlock/wiki/What-%C2%B5Block-will-or-should-do)
+  - [What I expect µBlock to do in the (near) future](/Snapy/uBlock/wiki/What-I-expect-%C2%B5Block-to-do-in-the-%28near%29-future)
   - [Tricks and tips](/gorhill/uBlock/wiki/Tricks-and-tips) (see revisions)
 - µBlock and others : 
   - [Blocking ads, trackers, malwares](/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares)
@@ -32,7 +32,7 @@ Install from web stores ([Chrome](https://chrome.google.com/webstore/detail/%C2%
     - [Own memory usage : benchmarks over time](/gorhill/uBlock/wiki/Own-memory-usage:-benchmarks-over-time)
     - [Contributed memory usage : benchmarks over time](/gorhill/uBlock/wiki/Contributed-memory-usage:-benchmarks-over-time)
 - Myths and counterpoints
-  - [Counterpoint : Who care about efficiency, I have 8 GB and/or a quad-core CPU](/gorhill/uBlock/wiki/Who-cares-about-efficiency,-I-have-8-GB-and%7Cor-a-quad-core-CPU)
   - [Myth : µBlock consumes over 80MB](/gorhill/uBlock/wiki/Myth:-%C2%B5Block-consumes-over-80MB)
   - [Myth : µBlock is just slightly less resource intensive than Adblock Plus](/gorhill/uBlock/wiki/Myth:-%C2%B5Block-is-just-slightly-less-resource-intensive-than-Adblock-Plus)
+  - [Counterpoint : Who care about efficiency, I have 8 GB and/or a quad-core CPU](/gorhill/uBlock/wiki/Who-cares-about-efficiency,-I-have-8-GB-and%7Cor-a-quad-core-CPU)
   - [Counterpoints : unsorted](/gorhill/uBlock/wiki/Counterarguments)
