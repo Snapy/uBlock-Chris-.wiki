@@ -4,7 +4,7 @@ You should use [default-deny](/gorhill/uBlock/wiki/Dynamic-filtering:-default-de
 
 Here is my selection of lists:
 - Common
-    - My filters
+    - *My filters*
     - µBlock filters
     - µBlock filters - Privacy
   - Ads
@@ -18,7 +18,7 @@ Here is my selection of lists:
     - Anti-ThirdpartySocial : to get rid of Facebook (not always used).
     - Fanboy's Social Blocking List : if you don't use/care about social networks (idem).
 
-- Hosts
+- Hosts (do not select if using along µMatrix)
   - Malware domains
     - Malware Domain List
     - Malware domains
@@ -26,15 +26,15 @@ Here is my selection of lists:
   - Multipurpose
     - Dan Pollock’s hosts file‎
     - hpHosts’s Ad and tracking servers‎
-    -  MVPS HOSTS
+    - MVPS HOSTS
 
 - Regions, Languages
   - EU: Prebake - Filter Obtrusive Cookie Notices
-  - My language list (FR)
+  - *My language list* (FR)
   - AntiPubWeb (FR)
 
-=> ~ 105 000 network filters and ~ 45 000 cosmetic filters (20 Feb. 2015)
+=> ~ 110 000 network filters and ~ 42 000 cosmetic filters (23 Feb. 2015)
 
 Other lists you might consider using are listed [here] (/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) and [here] (/snapy/uBlock/wiki/Lists-from-around-the-web) (my wiki).
 
-**Important:** Use at your own risks, although there shouldn't be any.
+*Quite important:* Use at your own risks, although there shouldn't be any.
