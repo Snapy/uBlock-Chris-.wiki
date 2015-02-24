@@ -4,10 +4,6 @@
 
 ### External filter lists of interest
 
-##### Fanboy's Anti-thirdparty Fonts
-
-`https://www.fanboy.co.nz/fanboy-antifonts.txt`
-
 #### Facebook
 
 ###### Facebook annoyances blocker
@@ -40,8 +36,15 @@
 
 `https://easylist-downloads.adblockplus.org/yt_annoyances_other.txt`
 
+#### Other lists
+
 ##### AntiPubWeb
 
 `http://www.antipubfirefox.org/antipub/antipubfirefox-adblocklist-current-expanded.txt`
+
+##### Fanboy's Anti-thirdparty Fonts
+
+`https://www.fanboy.co.nz/fanboy-antifonts.txt`
+
 
 [Add more lists...]
