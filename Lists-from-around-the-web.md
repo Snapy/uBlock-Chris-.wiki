@@ -36,15 +36,21 @@
 
 `https://easylist-downloads.adblockplus.org/yt_annoyances_other.txt`
 
+#### Fanboy
+
+##### Fanboy's Anti-thirdparty Fonts
+
+`https://www.fanboy.co.nz/fanboy-antifonts.txt`
+
+##### Fanboy Complete list
+
+`http://fanboy.co.nz/r/fanboy-complete.txt`
+
 #### Other lists
 
 ##### AntiPubWeb
 
 `http://www.antipubfirefox.org/antipub/antipubfirefox-adblocklist-current-expanded.txt`
-
-##### Fanboy's Anti-thirdparty Fonts
-
-`https://www.fanboy.co.nz/fanboy-antifonts.txt`
 
 
 [Add more lists...]
