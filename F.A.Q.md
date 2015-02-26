@@ -1,4 +1,4 @@
-Collection of questions which have been asked, along with the answer I provided, or I would have provided.
+Collection of questions which have been asked, along with the answer gorhill provided, or he would have provided.
 
 #### Does it block Youtube ads?
 
@@ -6,9 +6,7 @@ If there are filters to block Youtube ads in EasyList, then yes, it will block Y
 
 #### Is [_other blocker placeholder_] still needed with µBlock?
 
-It all depends of the filter lists you use, and whether you use dynamic filtering in µBlock. I run benchmarks regarding blocking efficiency, this may help you decide whether you should keep another blocker to complement µBlock, or whether you should drop it and further configure µBlock to block more: [µBlock and others: Blocking ads, trackers, malwares](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares). The [resulting diffs](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares#data-diffs) are particularly useful in making a decision.
-
-
+It all depends of the filter lists you use, and whether you use dynamic filtering in µBlock. I run benchmarks regarding blocking efficiency, this may help you decide whether you should keep another blocker to complement µBlock, or whether you should drop it and further configure µBlock to block more: [µBlock and others: Blocking ads, trackers, malwares](https://github.com/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares). The [resulting diffs](/gorhill/uBlock/wiki/%C2%B5Block-and-others:-Blocking-ads,-trackers,-malwares#data-diffs) are particularly useful in making a decision.
 
 #### Fails to block Google Search ads
 
@@ -20,9 +18,9 @@ If you feed µBlock with an invalid cosmetic filter in the _"My filters"_ pane i
 
 Yes.
 
-#### Is µBlock related to µTorrent?
+#### Is µBlock related to µTorrent (or any µ~ product) ?
 
-No.
+No, except for µMatrix.
 
 #### How often are filter lists updated?
 
@@ -46,13 +44,23 @@ You probably have a bad filter entry in your _"My filters"_ pane in the dashboar
 
 Will cause that exact problem.
 
+#### The badge count is very high, doesn't this slow down µBlock?
+
+- Open a new document in a plain text editor
+- Type "1"
+- Notice the text editor's responsiveness
+- Replace "1" with "1,000,000"
+- Notice the text editor's responsiveness
+
+Sounds absurd? It is. So is the claim that a high badge count slows down µBlock. It's just a _counter_ for the number of blocked network requests.
+
 #### I am worried about stability, should I wait for v1.0?
 
 µBlock is considered stable. The version number is just a convenience to differentiate one release from another one. It doesn't have any more meaning than this.
 
 #### YouTube filtering options à la ABP (or, Facebook filtering options à la ABP)
 
-These filter lists do not come with a Creative Common license, thus µBlock is not shipping with these lists. But you can add them manually as custom filter lists. You can find URLs to various external lists on this page: [Filter lists from around the web](https://github.com/gorhill/uBlock/wiki/Filter-lists-from-around-the-web).
+These filter lists do not come with a Creative Common license, thus µBlock is not shipping with these lists. But you can add them manually as custom filter lists. You can find URLs to various external lists on this page: [Filter lists from around the web](/gorhill/uBlock/wiki/Filter-lists-from-around-the-web).
 
 #### Are you paid to develop µBlock?
 
@@ -60,6 +68,15 @@ No.
 
 I like to code, and the reward is to see the resulting work useful to others, sometimes [in unexpected ways](https://www.youtube.com/watch?v=90NsjKvz9Ns).
 
+#### Why not Firefox first instead of Chromium?
+
+In as little words as possible, with as little private matters disclosed:
+
+- Fall 2013
+- I am Firefox/NoScript user
+- Other user is Chromium/ABP
+- Worried about Chromium user not being protected against `iframe` loading freely (as opposed to Firefox/NoScript)
+- Looked into Chrome API to just quickly [hack together](https://news.ycombinator.com/item?id=6871331) a homespun `iframe` blocker
 
 #### About that CSS selector with "www.faceporn.net" in it...
 
