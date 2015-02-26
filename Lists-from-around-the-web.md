@@ -38,17 +38,17 @@
 
 #### Fanboy
 
-##### Fanboy's Anti-thirdparty Fonts
+###### Fanboy's Anti-thirdparty Fonts
 
 `https://www.fanboy.co.nz/fanboy-antifonts.txt`
 
-##### Fanboy Complete list
+###### Fanboy Complete list
 
 `http://fanboy.co.nz/r/fanboy-complete.txt`
 
 #### Other lists
 
-##### AntiPubWeb
+###### AntiPubWeb
 
 `http://www.antipubfirefox.org/antipub/antipubfirefox-adblocklist-current-expanded.txt`
 
