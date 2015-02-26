@@ -3,44 +3,53 @@ You should use [default-deny](/gorhill/uBlock/wiki/Dynamic-filtering:-default-de
 ***
    Here is my selection of lists :
 ##### Common
-- Personal
-  - *My filters*
-  - µBlock filters
-  - µBlock filters - Privacy
-- Ads
-  - Anti-Adblock Killers (with the userscript)
-  - EasyList
-  - Peter Lowe's Ad server List
-- Privacy
-  - EasyPrivacy
-  - Fanboy's Enhanced Tracking List
-- Social (not always used)
-  - Anti-ThirdpartySocial : to get rid of Facebook.
-  - Fanboy's Social Blocking List : if you don't use/want social networks/sharing.
+  - Personal
+- *My filters*
+- µBlock filters
+- µBlock filters - Privacy
 
-##### Hosts (do not select if using along µMatrix)
-- Malware
-  - Malware Domain List
-  - Malware domains
-  - Spam404 [1]
-- Multipurpose
-  - Dan Pollock’s hosts file‎
-  - hpHosts’s Ad and tracking servers‎ ([Block more, way more] (/gorhill/uBlock/wiki/Block-more,-way-more) a wiki page)
-  - MVPS HOSTS
+  - Ads
+- Anti-Adblock Killers (with the userscript)
+- EasyList
+- Peter Lowe's Ad server List [1]
 
-##### Regions, Languages
+  - Privacy
+- EasyPrivacy
+- Fanboy's Enhanced Tracking List
+
+  - Social
+- Anti-Facebook List : to get rid of Facebook.
+- Fanboy's Social Blocking List : **only** if you don't use/want social networks/sharing (not always used).
+
+##### Hosts (***do not select*** if using along µMatrix)
+  - Malware
+- Malware Domain List
+- Malware domains
+- Spam404 [2]
+  - Multipurpose
+- Dan Pollock’s hosts file‎
+- hpHosts’s Ad and tracking servers‎ ([Block more, way more](/gorhill/uBlock/wiki/Block-more,-way-more) [wiki])
+- MVPS HOSTS
+
+#### Regions, Languages
 - EU: Prebake - Filter Obtrusive Cookie Notices
 - *My language list* (FR)
 - AntiPubWeb (FR)
 
-=> ~ 110 000 network filters and ~ 41 000 cosmetic filters (24 Feb. 2015)
+=> ~ 113 000 network filters and ~ 41 000 cosmetic filters (26 Feb. 2015)
 
-Many more... [2]
+As opposed to default lists :
+
+=> ~ 60 000 network filters and ~ 33 000 cosmetic filters (26 Feb. 2015)
+
+And many more... [3]
 
 ###### Notes
 
-[1] Keep Spam404 selected even if you use µMatrix (not included by default).
+[1] Only ~ 1 000 used out of ~ 2 500 in my configuration so I don't always use it (although I should) but 99% is used with default preselected filter lists.
 
-[2] Other lists you might consider using are listed [here] (/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) and [here] (/snapy/uBlock/wiki/Lists-from-around-the-web) (my wiki).
+[2] Keep Spam404 selected even if you use µMatrix (not included by default).
 
-*Quite important :* Use at your own risks, although there shouldn't be any.
+[3] Other lists you might consider using are listed [here](/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) and [here](/snapy/uBlock/wiki/Lists-from-around-the-web) (my wiki).
+
+*Quite important :* Use at your own risks, although there shouldn't be any. I haven't had any breakage and my browser doesn't feel slow.
