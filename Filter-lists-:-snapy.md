@@ -10,7 +10,7 @@ You should use [default-deny](/gorhill/uBlock/wiki/Dynamic-filtering:-default-de
   - Ads
 - Anti-Adblock Killers (with the userscript)
 - EasyList
-- Peter Lowe's Ad server List<sup>[1]</sup>
+- Peter Lowe's Ad server List <sup><a href="#Foo">1</a></sup>
   - Privacy
 - EasyPrivacy
 - Fanboy's Enhanced Tracking List
@@ -22,7 +22,7 @@ You should use [default-deny](/gorhill/uBlock/wiki/Dynamic-filtering:-default-de
   - Malware  
 - Malware Domain List
 - Malware domains
-- Spam404<sup><a href="#1">1</a></sup>
+- Spam404<sup>[2]</sup>
   - Multipurpose
 - Dan Pollock’s hosts file‎
 - hpHosts’s Ad and tracking servers‎ ([wiki](/gorhill/uBlock/wiki/Block-more,-way-more "Block more, way more"))
@@ -43,7 +43,7 @@ And many more<sup>[3]</sup>...
 
 ###### Notes
 
-[1](#1) Only ~ 1 000 used out of ~ 2 500 in my configuration so I don't always use it (although I should) but 99% is used with default preselected filter lists.
+[Foo](#Foo) Only ~ 1 000 used out of ~ 2 500 in my configuration so I don't always use it (although I should) but 99% is used with default preselected filter lists.
 
 [2] Keep Spam404 selected even if you use µMatrix (not included by default).
 
