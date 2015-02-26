@@ -10,7 +10,7 @@ You should use [default-deny](/gorhill/uBlock/wiki/Dynamic-filtering:-default-de
   - Ads
 - Anti-Adblock Killers (with the userscript)
 - EasyList
-- Peter Lowe's Ad server List <sup><a href="#Foo">1</a></sup>
+- Peter Lowe's Ad server List <sup><a href="#1">1</a></sup>
   - Privacy
 - EasyPrivacy
 - Fanboy's Enhanced Tracking List
@@ -43,10 +43,12 @@ And many more<sup>[3]</sup>...
 
 ###### Notes
 
-[Foo](#Foo) Only ~ 1 000 used out of ~ 2 500 in my configuration so I don't always use it (although I should) but 99% is used with default preselected filter lists.
+[1](#1) Only ~ 1 000 used out of ~ 2 500 in my configuration so I don't always use it (although I should) but 99% is used with default preselected filter lists.
 
 [2] Keep Spam404 selected even if you use µMatrix (not included by default).
 
 [3] Other lists you might consider using are listed [here](/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) and [here](/snapy/uBlock/wiki/Lists-from-around-the-web) (my wiki).
+
+[4] *Note*
 
 *Quite important :* Use at your own risks, although there shouldn't be any. I haven't had any breakage and my browser doesn't feel slow.
