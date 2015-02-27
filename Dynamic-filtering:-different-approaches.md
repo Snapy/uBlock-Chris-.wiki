@@ -1,0 +1,1 @@
+This page will list how to use µBlock from different (advanced) blockers approach (NoScript, RequestPolicy, default-deny [*link only*], mere reporting tool, *ad blocker*).
