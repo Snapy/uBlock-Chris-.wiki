@@ -8,10 +8,10 @@ You should use [default-deny](/gorhill/uBlock/wiki/Dynamic-filtering:-default-de
 - µBlock filters
 - µBlock filters - Privacy
   - Ads
-- Anti-Adblock Killers (with the userscript)
+- Anti-Adblock Killers<sup>[1](#1)</sup>
 - EasyList
-- Peter Lowe's Ad server List<sup>[1](#1)</sup>
-  - Privacy
+- Peter Lowe's Ad server List
+  - Privacy<sup>[5](#5)</sup>
 - EasyPrivacy
 - Fanboy's Enhanced Tracking List
   - Social
@@ -33,19 +33,21 @@ You should use [default-deny](/gorhill/uBlock/wiki/Dynamic-filtering:-default-de
 - *My language list* (FR)
 - AntiPubWeb (FR)
 
-=> ~ 113 000 network filters and ~ 41 000 cosmetic filters (27 Feb. 2015)
+=> ~ 108 000 network filters and ~ 41 000 cosmetic filters (28 Feb. 2015)
 
 As opposed to default lists :
 
-=> ~ 60 000 network filters and ~ 33 000 cosmetic filters (27 Feb. 2015)
+=> ~ 60 000 network filters and ~ 33 000 cosmetic filters (28 Feb. 2015)
 
 And many more<sup>[4](#4)</sup>...
 
+*Quite important :* Use at your own risks, although there shouldn't be any. I haven't had any breakage and my browser doesn't feel slow.
+
 ###### Notes
 
-[<a name="0"/>0] Only a few filters, mostly cosmetic, to hide casual annoyances.
+[<a name="0"/>0] Only a few filters : cosmetic, to hide casual annoyances and exceptions to unbreak sites.
 
-[<a name="1"/>1] In my configuration : ![](https://raw.githubusercontent.com/Snapy/uBlock/master/doc/img/Peter-filter-count.png "Number of filters used"). So I deselect it sometimes (not advised) but more domains used with default filter lists.
+[<a name="1"/>1] Don't forget to install the [userscript](/reek/anti-adblock-killer/blob/master/README.md#anti-adblock-killer--reek "Homepage on GitHub") ([direct link](https://raw.githubusercontent.com/reek/anti-adblock-killer/master/anti-adblock-killer.user.js))
 
 [<a name="2"/>2] Regarding Malware domains (long-lived)‎ see [this issue] (/gorhill/ublock/issues/758 "Malware domains long-lived no longer necessary?").
 
@@ -53,4 +55,4 @@ And many more<sup>[4](#4)</sup>...
 
 [<a name="4"/>4] Other lists you might consider using are listed on [here](/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) and [[here|Lists-from-around-the-web]] (my wiki).
 
-*Quite important :* Use at your own risks, although there shouldn't be any. I haven't had any breakage and my browser doesn't feel slow.
+[<a name="5"/>5] Keep in mind that this will block self-hosted analytics tools (e.g Piwik) that don't rely on centralized servers (as opposed to Google Analytics) and that *can* be used by webmasters to improve the user experience of their website and *not* for tracking purposes. So use wisely.
