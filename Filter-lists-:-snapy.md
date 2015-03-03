@@ -1,45 +1,48 @@
-You should use [default-deny](/gorhill/uBlock/wiki/Dynamic-filtering:-default-deny) now or any other 3rd party request blocking approach. There are (too many) nasties left unblocked by mainstream static filters.
+If you use [default-deny](/gorhill/uBlock/wiki/Dynamic-filtering:-default-deny) (you should) or any other 3rd party request blocking approach/extension, you _don't_ need to enable filter lists. There are (too many) nasties left unblocked by mainstream static filters and default-deny _might_ be better than Fanboy's lists to block (3rd party) social content.
 
 ***
-   Here is my selection of lists :  
-##### Common  
+Here is my selection of lists :  
+##### Common
   - Personal
 - *My filters<sup>[0](#0)</sup>*
 - µBlock filters
 - µBlock filters - Privacy
   - Ads
-- Anti-Adblock Killers<sup>[1](#1)</sup>
+- **¤** Anti-Adblock Killers<sup>[1](#1)</sup>
 - EasyList
 - Peter Lowe's Ad server List
-  - Privacy<sup>[5](#5)</sup>
+  - Privacy<sup>[5 !](#5 "Important note")</sup>
 - EasyPrivacy
-- Fanboy's Enhanced Tracking List
+- **¤** Fanboy's Enhanced Tracking List
   - Social
 - Anti-Facebook List : to get rid of Facebook.
-- Fanboy's Social Blocking List : **only** if you don't use/want social integration (not always used).
+- **¤** Fanboy's Social Blocking List : **only** if you don't use/want social integration (not always used).
 
-##### Hosts (***do not select*** if using along µMatrix)
+##### Hosts (_do not select_ if using along µMatrix)
   - Malware<sup>[2](#2)</sup>
 - Malware Domain List
 - Malware domains
 - Spam404<sup>[3](#3)</sup>
   - Multipurpose
 - Dan Pollock’s hosts file‎
-- hpHosts’s Ad and tracking servers‎ ([[important note|Block-more,-way-more]] : "Block more, way more")
+- hpHosts’s Ad and tracking servers‎ ([important note](/gorhill/uBlock/wiki/Block-more,-way-more "Block more, way more"))
 - MVPS HOSTS
 
 ##### Regions, Languages
 - EU: Prebake - Filter Obtrusive Cookie Notices
-- *My language list* (FR)
+- _My language list_
+
+##### Others<sup>[4](#4 "And many more...")</sup>
+- Anti Adblock Warning Removal
 - AntiPubWeb (FR)
 
-=> ~ 108 000 network filters and ~ 41 000 cosmetic filters (28 Feb. 2015)
+=> ~ 113 000 (_+ 5 000_) network filters and ~ 40 500 (_+ 10 000_) cosmetic filters (03 Mar. 2015)
 
-As opposed to default lists :
+As opposed to default lists :  
+=> ~ 60 000 network filters and ~ 33 000 cosmetic filters (03 Mar. 2015)
 
-=> ~ 60 000 network filters and ~ 33 000 cosmetic filters (28 Feb. 2015)
 
-And many more<sup>[4](#4)</sup>...
+I now find Fanboy's lists to be too aggressive, some users reported that some cosmetic filters in the "Social Blocking List" also block Facebook logo even when it is just to illustrate an article.
 
 *Quite important :* Use at your own risks, although there shouldn't be any. I haven't had any breakage and my browser doesn't feel slow.
 
@@ -56,3 +59,5 @@ And many more<sup>[4](#4)</sup>...
 [<a name="4"/>4] Other lists you might consider using are listed on [here](/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) and [[here|Lists-from-around-the-web]] (my wiki).
 
 [<a name="5"/>5] Keep in mind that this will block self-hosted analytics tools (e.g Piwik) that don't rely on centralized servers (as opposed to Google Analytics) and that *can* be used by webmasters to improve the user experience of their website and *not* for tracking purposes. So use wisely.
+
+**¤** : Optional but no breakage
