@@ -1,4 +1,4 @@
-  - Main changed pages :
+Main changed pages :
 - [Wiki home](/snapy/uBlock/wiki/)  
 - [[Filter lists : Snapy|Filter-lists-:-snapy]]  
 - [[Expectations|What-I-expect-µBlock-to-do-in-the-(near)-future]]  
