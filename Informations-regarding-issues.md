@@ -1,16 +1,22 @@
-If you wish to open an issue I strongly advise you following the following steps :
+If you wish to open an issue I strongly suggest following these advice :
 
-Any kind of feedback :  
+##### Bug report
+- Is it reproducible with a new profile, latest version **and** out-of-the-box settings ?
+If yes then
+  - Steps to reproduce :
 - µBlock version
-- Browser : Name and version (*optionally* OS)
+- Browser used and version (*optionally* OS)
 - Filter lists selected
-- Dynamic filtering rules
+- Settings
+- Dynamic filtering rules  
+or
+- URL to test
 
-- Does it work with a new profile ?
-
-Bug report
-- Steps to reproduce or URL to test
-
-Suggestion (e.g change or new feature)
-- Does it benefit to the majority of users (remember µBlock is for users)
+###### Suggestion (e.g change or new feature)
+- Does it benefit to the majority of users ()
 - Can it be achieved through a browser feature
+- If there is a visual counterpart
+  - Will it clutter the UI
+
+
+**Important :** Always remember µBlock is designed by and for users with ease of use in mind.
