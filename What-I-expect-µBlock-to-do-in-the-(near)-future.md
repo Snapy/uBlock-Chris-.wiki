@@ -1,2 +1,5 @@
 - Better element picker
+  - already some impressive enhancements in 0.9.0.0
 - More dynamic filtering acceptable rule syntax
+  - no as issue [#926](/gorhill/ublock/issues/926)
+- Stay the best (ad) blocker available (i.e FOSS, clutter-free, user-friendly and so on)
