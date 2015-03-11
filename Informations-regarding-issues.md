@@ -1,16 +1,8 @@
-If you wish to open an issue I strongly suggest following these advice :
+**It is now provided at the top of an new issue through CONTRIBUTING.md file so click on the link and follow the given instructions _except_ for suggestions.**
 
-##### Bug report
-- Is it reproducible with a new profile, latest version **and** out-of-the-box settings ?
-If yes then
-  - Steps to reproduce :
-- µBlock version
-- Browser used and version (*optionally* OS)
-- Filter lists selected
-- Settings
-- Dynamic filtering rules  
-or
-- URL to test
+***
+
+If you wish to make a suggestion I strongly suggest following these advice :
 
 ###### Suggestion (e.g change or new feature)
 - Does it benefit to the majority of users ()
