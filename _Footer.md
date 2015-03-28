@@ -1,1 +1,1 @@
-*Original pages (if available) can be found on [µBlock's wiki](/gorhill/ublock/wiki "µBlock main wiki")*
+_Original pages (if available) can be found on [uBlock's wiki](/gorhill/ublock/wiki "uBlock main wiki")_
