@@ -10,7 +10,7 @@ I actually have 3 different configurations, each of them being a combination of 
 - uBlock filters - Privacy
   - Ads
 - Adblock Warning Removal List
-- **¤** Anti-Adblock Killers<sup>[1](#1)</sup>
+- Anti-Adblock Killers<sup>[1](#1)</sup>
 - EasyList
 - Peter Lowe's Ad server List
   - Privacy<sup>[5 !](#5 "Important note")</sup>
