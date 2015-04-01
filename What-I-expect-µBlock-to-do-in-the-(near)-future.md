@@ -6,7 +6,10 @@
 
 
 - AdGuard Adblocker  
-  - recently updated to version 2 with some features really similar to uBlock
-    - A network request log
+  - recently updated to version 2.0.4 with some features really similar to uBlock
+    - A network request log easy-to-use
     - Improved memory usage (was already good but is now slightly better than uBlock)
     - A "Pause Adguard Protection" function
+
+
+[Ownership changes ?]
