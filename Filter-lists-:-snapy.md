@@ -27,7 +27,7 @@ I actually have 3 different configurations, each of them being a combination of 
 - Spam404<sup>[3](#3)</sup>
   - Multipurpose
 - Dan Pollock’s hosts file‎
-- hpHosts’s Ad and tracking servers‎<sup>[important note](/gorhill/uBlock/wiki/Block-more,-way-more "Block more, way more")</sup>
+- hpHosts’s Ad and tracking servers‎<sup>[**Important** note](/gorhill/uBlock/wiki/Block-more,-way-more "Block more, way more")</sup>
 - MVPS HOSTS
 
 ##### Regions, Languages
@@ -36,12 +36,12 @@ I actually have 3 different configurations, each of them being a combination of 
 
 ##### Others<sup>[4](#4 "And many more...")</sup>
 - AntiPubWeb (FR)
-- [my-ublock-static-filters]‎
+- [my-ublock-static-filters]‎<sup>[note](# "From pastebin")</sup>
 
-=> ~ 91 300 network filters and ~ 41 300 cosmetic filters (1 Apr. 2015)
+=> ~ 95 000 network filters and ~ 42 000 cosmetic filters (7 Apr. 2015)
 
 As opposed to default lists :  
-=> ~ 48 800 network filters and ~ 33 300 cosmetic filters (1 Apr. 2015)
+=> ~ 52 000 network filters and ~ 33 300 cosmetic filters (7 Apr. 2015)
 
 
 
