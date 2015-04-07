@@ -5,5 +5,5 @@ Main changed pages :
 - [[F.A.Q|F.A.Q]]  
 - [Informations regarding issues](/Snapy/uBlock/wiki/Informations-regarding-issues "A few useful tips")  
 - [[Dynamic filtering : different approaches|Dynamic-filtering:-different-approaches]] (NoScript...)  
-- [[Why choose uBlock ?|Why-choose-uBlock-%3F]]  
+- [[Why choose uBlock ?|Why-choose-uBlock-?]]  
 (More to be added)  
