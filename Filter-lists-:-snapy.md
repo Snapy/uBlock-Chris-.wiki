@@ -14,7 +14,6 @@ I actually have 3 different configurations, each of them being a combination of 
 - EasyList
 - Peter Lowe's Ad server List
   - Privacy
-- <sub>:warning: Block all well known privacy trackers<sup>[note](# "In uBlock Origin 0.9.4.4")</sup> (gnuzilla.gnu.org) </sub>
 - **¤** EasyPrivacy<sup>[**5 !** ](#5 "Important note")</sup>
 - Fanboy's Enhanced Tracking List
   - Social
@@ -43,7 +42,7 @@ I actually have 3 different configurations, each of them being a combination of 
 => ~ 100 000 network filters and ~ 41 500 cosmetic filters (10 May 2015)
 
 As opposed to default lists :  
-=> ~ 53 600 network filters and ~ 33 600 cosmetic filters (10 May 2015)
+=> ~ <abbr title="uBlock Origin/uBlock" >52 700/57 100</abbr> network filters and ~ 33 700 cosmetic filters (10 May 2015)
 
 
 
