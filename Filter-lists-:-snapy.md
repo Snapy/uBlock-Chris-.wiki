@@ -20,7 +20,7 @@ I actually have 3 different configurations, each of them being a combination of 
 - Anti-Facebook List : to get rid of Facebook.
 - :warning: Fanboy's Social Blocking List : **only** if you don't use/want social integration.
 
-##### Hosts (_do not select_ if using along µMatrix)
+##### Hosts (_do not select_ if using along uMatrix)
   - Malware<sup>[2](#2)</sup>
 - Malware Domain List
 - Malware domains
@@ -39,10 +39,10 @@ I actually have 3 different configurations, each of them being a combination of 
 - Spyware filter (Adguard)
 - [my-ublock-static-filters]‎<sup>[note 6](#6 "From pastebin")</sup>
 
-=> ~ 100 000 network filters and ~ 41 500 cosmetic filters (10 May 2015)
+=> ~ 115 000 network filters and ~ 41 800 cosmetic filters (23 May 2015)
 
 As opposed to default lists :  
-=> ~ <abbr title="uBlock Origin/uBlock" >52 700/57 100</abbr> network filters and ~ 33 700 cosmetic filters (10 May 2015)
+=> ~ 53 000 network filters and ~ 34 000 cosmetic filters (23 May 2015)
 
 
 
@@ -51,7 +51,7 @@ As opposed to default lists :
 <a name="0"/>0. Only a few filters : cosmetic, to hide casual annoyances and exceptions to unbreak sites. Made my own maintained list hosted on GitHub.  
 <a name="1"/>1. Don't forget to install the [userscript](/reek/anti-adblock-killer/blob/master/README.md#anti-adblock-killer--reek "Homepage on GitHub") <sup>[[direct link](https://raw.githubusercontent.com/reek/anti-adblock-killer/master/anti-adblock-killer.user.js)]</sup> (_optional_).  
 <a name="2"/>2. Regarding Malware domains (long-lived)‎ see [this issue] (/chrisaljoudi/ublock/issues/758 "Malware domains long-lived no longer necessary?"). As of march 2015 this list is included Malware domains (the count is 0 if both are enabled).  
-<a name="3"/>3. Keep Spam404 selected even if you use µMatrix (not included by default).  
+<a name="3"/>3. Keep Spam404 selected even if you use uMatrix (not included by default).  
 <a name="4"/>4. Other lists you might consider using are listed [here](/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) and [[here|Lists-from-around-the-web]] (my wiki).  
 <a name="5"/>5. Keep in mind that this will block self-hosted analytics tools (e.g Piwik) that don't rely on centralized servers (as opposed to Google Analytics) and that _can_ be used by webmasters to improve the user experience of their website and *not* for tracking purposes (e.g user behavior). So use wisely.  
 <a name="6"/>6. The [pastebin](http://pastebin.com/raw.php?i=sEFfdDys).
