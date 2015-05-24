@@ -52,5 +52,7 @@
 
 `http://www.antipubfirefox.org/antipub/antipubfirefox-adblocklist-current-expanded.txt`
 
-
 [Add more lists...]
+
+
+I'm working on a Google Doc listing a lot of lists for every need (more regional lists, various annoyances).
