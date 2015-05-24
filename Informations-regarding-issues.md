@@ -4,11 +4,11 @@
 
 If you wish to make a suggestion I strongly suggest following these advice :
 
-###### Suggestion (e.g change or new feature)
-- Does it benefit to the majority of users ()
+###### Suggestion
+- Does it benefit to the majority of users
 - Can it be achieved through a browser feature
 - If there is a visual counterpart
   - Will it clutter the UI
 
 
-**Important :** Always remember µBlock is designed by and for users with ease of use in mind.
+**Important :** Always remember uBlock (Origin) is designed by and for users with ease of use in mind.
