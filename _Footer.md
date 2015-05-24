@@ -1,1 +1,1 @@
-_Original pages (if available) can be found on [uBlock's wiki](/gorhill/ublock/wiki "uBlock main wiki")_
+_Original pages (if available) can be found on [uBlock Origin's wiki](/gorhill/ublock/wiki "uBlock Origin wiki")_
