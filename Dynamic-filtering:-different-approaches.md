@@ -22,7 +22,8 @@ Note that this forces all requests to be accepted/made by the browser.
 #### uBlock as an ad blocker (aka _whitelist mode_, **by default**)
 
  _**No** rules_ (i.e default setup + [[additionnal|Filter-lists-:-snapy]] [[lists|Lists-from-around-the-web]])  
-AND/OR`* [ad/tracking server to block] * block`  
+\- - - - -  _and / or_  - - - - -  
+`* [ad/tracking server to block] * block`  
 It acts like a hosts file. Allowing you to go to the website depends on which uBlock you're using.  
 
 
