@@ -14,8 +14,13 @@ I actually have 3 different configurations, each of them being a combination of 
 - EasyList
 - Peter Lowe's Ad server List
   - Privacy
-- **¤** EasyPrivacy<sup>[**5 !** ](#5 "Important note")</sup>
+- Basic tracking list by Disconnect‎
+- :warning: **¤** EasyPrivacy<sup>[**5 !** ](#5 "Important note")</sup>
 - Fanboy's Enhanced Tracking List
+  - Malware Domains
+- Malvertising filter list by Disconnect‎
+- Malware filter list by Disconnect‎
+- Spam404
   - Social
 - Anti-Facebook List : to get rid of Facebook.
 - :warning: Fanboy's Social Blocking List : **only** if you don't use/want social integration.
@@ -24,7 +29,7 @@ I actually have 3 different configurations, each of them being a combination of 
   - Malware<sup>[2](#2)</sup>
 - Malware Domain List
 - Malware domains
-- Spam404<sup>[3](#3)</sup>
+- <sub>Spam404</sub><sup>[3](#3)</sup>
   - Multipurpose
 - Dan Pollock’s hosts file‎
 - hpHosts’s Ad and tracking servers‎<sup>[**Important** note](/gorhill/uBlock/wiki/Block-more,-way-more "Block more, way more")</sup>
@@ -38,11 +43,12 @@ I actually have 3 different configurations, each of them being a combination of 
 - AntiPubWeb (FR)
 - Spyware filter (Adguard)
 - [my-ublock-static-filters]‎<sup>[note 6](#6 "From pastebin")</sup>
+- Block-EU-Cookie-Shit-List‎
 
-=> ~ 115 000 network filters and ~ 41 800 cosmetic filters (23 May 2015)
+=> ~ 129 000 network filters and ~ 43 000 cosmetic filters (28 May 2015)
 
 As opposed to default lists :  
-=> ~ 53 000 network filters and ~ 34 000 cosmetic filters (23 May 2015)
+=> ~ 53 000 network filters and ~ 33 790 cosmetic filters (28 May 2015)
 
 
 
