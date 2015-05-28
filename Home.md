@@ -11,6 +11,7 @@ Install from web stores ([Chrome](https://chrome.google.com/webstore/detail/ublo
   - [Filter syntax extensions](/gorhill/uBlock/wiki/Filter-syntax-extensions)
   - [Element picker] (/gorhill/uBlock/wiki/Element-picker)
   - The [Logger](/gorhill/uMatrix/wiki/Logger) (see also "[The network request logger] (/gorhill/uBlock/wiki/The-network-request-logger)")
+    - [Dynamic URL filtering](/gorhill/uBlock/wiki/Dynamic-URL-filtering)
   - Advanced features<sup>[3](#3)</sup>
     - [[Dynamic filtering|Dynamic-filtering]]
     - [Manually editing per site switches](/gorhill/uBlock/wiki/Manually-editing-per-site-switches)
