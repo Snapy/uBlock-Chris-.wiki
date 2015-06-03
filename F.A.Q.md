@@ -1,10 +1,15 @@
 Collection of questions which have been asked, along with the answer gorhill provided, or he would have provided.
 
+
+#### Is there a Chinese translation of the uBlock Wiki?
+
+Yes, it is here: [中文](/fang5566/uBlock/wiki/FAQ)
+
 #### Does it block Youtube ads?
 
-If there are filters to block Youtube ads in EasyList, then yes, it will block Youtube ads.
+Because there are filters to block YouTube ads in EasyList, yes, it will block YouTube ads.
 
-#### Is [_other blocker placeholder_] still needed with uBlock?
+#### Is [_other blocker_] still needed with uBlock?
 
 It all depends of the filter lists you use, and whether you use dynamic filtering in Block. I run benchmarks regarding blocking efficiency, this may help you decide whether you should keep another blocker to complement uBlock, or whether you should drop it and further configure uBlock to block more: [uBlock and others: Blocking ads, trackers, malwares](/gorhill/uBlock/wiki/uBlock-and-others:-Blocking-ads,-trackers,-malwares). The [resulting diffs](/gorhill/uBlock/wiki/uBlock-and-others:-Blocking-ads,-trackers,-malwares#data-diffs) are particularly useful in making a decision.
 
