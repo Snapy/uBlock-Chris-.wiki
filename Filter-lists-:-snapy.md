@@ -1,13 +1,20 @@
-If you use [default-deny](/gorhill/uBlock/wiki/Dynamic-filtering:-default-deny) (you should) or any other 3rd party request blocking approach/extension, you _don't_ need to enable filter lists. There are (too many) nasties left unblocked by mainstream static filters.  
-I also have the feeling that default-deny _might_ be better than Fanboy's lists to block (3rd party) social content. I think Fanboy's lists are too aggressive, some users reported that the "Social Blocking List" also blocks/hides Facebook logo even when it is just to illustrate a blog or news article.
+If you use [default-deny](/gorhill/uBlock/wiki/Dynamic-filtering:-default-deny) (you should) or any other 3rd party request blocking approach/extension, you _don't_ need to enable filter lists. There are (too) many nasties left unblocked by mainstream static filters.  
+I also have the feeling that default-deny _might_ be better than Fanboy's lists to block (3rd party) social content. I think Fanboy's lists are too aggressive, as some users reported that the "Social Blocking List" also blocks/hides Facebook logo even when it is just to illustrate a blog or news article.
 
 ***
-I actually have 3 different configurations, each of them being a combination of 3 setups : one to block known harmful domains (always used), another one for ads and a last one for social/privacy stuff (_never_ used). Here is my selection of lists :  
+
+I actually have 3 different configurations, each one of them being a combination of the 3 setups below : 
+ 1. one to block known harmful domains & malware (always used)  
+ 2. one for ads  
+ 3. one for social/privacy stuff (_never_ used)  
+
+Here is my selection of lists : 
 ##### Common
   - Personal
 - *My filters<sup>[0](#0)</sup>*
-- uBlock filters
+- uBlock filters - Badware risks
 - uBlock filters - Privacy
+- uBlock filters - Unbreak
   - Ads
 - Adblock Warning Removal List
 - Anti-Adblock Killers<sup>[1](#1)</sup>
@@ -37,7 +44,7 @@ I actually have 3 different configurations, each of them being a combination of 
 
 ##### Regions, Languages
 - EU: Prebake - Filter Obtrusive Cookie Notices
-- _My language list_
+- _Your language list_
 
 ##### Others<sup>[4](#4 "And many more...")</sup>
 - AntiPubWeb (FR)
@@ -45,21 +52,22 @@ I actually have 3 different configurations, each of them being a combination of 
 - [my-ublock-static-filters]‎<sup>[note 6](#6 "From pastebin")</sup>
 - Block-EU-Cookie-Shit-List‎
 
-=> ~ 129 000 network filters and ~ 43 000 cosmetic filters (28 May 2015)
+=> 122 000+ network filters and ~ 45 000+ cosmetic filters (15 Jul 2015)<sup>[note 7](#7 "Small note")</sup>
 
 As opposed to default lists :  
-=> ~ 53 000 network filters and ~ 33 790 cosmetic filters (28 May 2015)
+=> ~ 49 500 network filters and ~ 34 200 cosmetic filters (15 Jul 2015)
 
 
 
 ###### Notes
 
-<a name="0"/>0. Only a few filters : cosmetic, to hide casual annoyances and exceptions to unbreak sites. Made my own maintained list hosted on GitHub.  
-<a name="1"/>1. Don't forget to install the [userscript](/reek/anti-adblock-killer/blob/master/README.md#anti-adblock-killer--reek "Homepage on GitHub") <sup>[[direct link](https://raw.githubusercontent.com/reek/anti-adblock-killer/master/anti-adblock-killer.user.js)]</sup> (_optional_).  
-<a name="2"/>2. Regarding Malware domains (long-lived)‎ see [this issue] (/chrisaljoudi/ublock/issues/758 "Malware domains long-lived no longer necessary?"). As of march 2015 this list is included Malware domains (the count is 0 if both are enabled).  
+<a name="0"/>0. Types of filters : cosmetic, to hide casual annoyances ; exceptions to unbreak sites ; normal filters to filter behind-the-scenes requests. Made my own maintained list hosted on GitHub.  
+<a name="1"/>1. Don't forget to install the [userscript](/reek/anti-adblock-killer/blob/master/README.md#anti-adblock-killer--reek "Homepage on GitHub") <sup>[[direct link] (https://raw.githubusercontent.com/reek/anti-adblock-killer/master/anti-adblock-killer.user.js)]</sup> (_optional_).  
+<a name="2"/>2. Regarding Malware domains (long-lived)‎ see [this issue] (/chrisaljoudi/ublock/issues/758 "Malware domains long-lived no longer necessary?"). As of march 2015 this list is included Malware domains (the count is 0 if both are enabled) as said by the list's maintainers.  
 <a name="3"/>3. Keep Spam404 selected even if you use uMatrix (not included by default).  
-<a name="4"/>4. Other lists you might consider using are listed [here](/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) and [[here|Lists-from-around-the-web]] (my wiki).  
+<a name="4"/>4. Other lists you might consider using are listed [here] (/gorhill/uBlock/wiki/Filter-lists-from-around-the-web) (main ublock wiki) (and [[here|Lists-from-around-the-web]] (my wiki)).  
 <a name="5"/>5. Keep in mind that this will block self-hosted analytics tools (e.g Piwik) that don't rely on centralized servers (as opposed to Google Analytics) and that _can_ be used by webmasters to improve the user experience of their website and *not* for tracking purposes (e.g user behavior). So use wisely.  
-<a name="6"/>6. The [pastebin](http://pastebin.com/raw.php?i=sEFfdDys).
+<a name="6"/>6. The [pastebin](http://pastebin.com/raw.php?i=sEFfdDys).  
+<a name="7"/>7. Some of the lists are not used (tedious job to have them all).  
 
 **¤** : Optional but no breakage
