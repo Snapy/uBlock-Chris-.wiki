@@ -3,10 +3,11 @@ I also have the feeling that **dynamically** blocking 3rd party requests _is_ be
 
 ***
 
-I actually have 3 different configurations, each one of them being a combination of the 3 setups below : 
+I actually have different configurations, each one of them being a combination of the 4 : 
  1. one to block known harmful domains & malware (always used)  
+ 3. one for tracking domains/privacy protection (always used)  
  2. one for ads  
- 3. one for social/privacy stuff (_never_ used)  
+ 4. one for social stuff (_never_ used)  
 
 Here is my selection of lists : 
 ##### Common
@@ -56,7 +57,7 @@ Here is my selection of lists :
 => ~120 000+ network filters and ~43 000+ cosmetic filters (08 Sep 2015)<sup>[note 7](#7 "Small note")</sup>
 
 As opposed to default lists :  
-=> ~ 49 500 network filters and ~ 34 200 cosmetic filters (15 Jul 2015)
+ => ~ 47 000 network filters and ~ 34 000 cosmetic filters (09 Sep 2015)
 
 
 
